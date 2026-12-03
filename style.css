@@ -1,0 +1,28 @@
+:root{--bg:#0f1720;--card:#18232f;--line:#2a3a4a;--txt:#e6edf3;--mut:#8aa0b4;--acc:#3ecf8e;--err:#ff6b6b}
+@media (prefers-color-scheme: light){:root{--bg:#f4f7fa;--card:#fff;--line:#d5dee7;--txt:#14202b;--mut:#5b6f82;--acc:#0b9d63;--err:#c62828}}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,Segoe UI,Arial,sans-serif;background:var(--bg);color:var(--txt)}
+header{padding:16px 24px;border-bottom:1px solid var(--line)}
+header h1{margin:0;font-size:20px} header p{margin:4px 0 0;color:var(--mut);font-size:13px}
+nav{display:flex;gap:8px;padding:12px 24px;flex-wrap:wrap}
+nav button{background:var(--card);color:var(--txt);border:1px solid var(--line);padding:8px 16px;border-radius:8px;cursor:pointer}
+nav button.on{background:var(--acc);color:#04210f;border-color:var(--acc);font-weight:600}
+main{padding:0 24px 40px;max-width:1100px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin-bottom:16px}
+h2{margin:0 0 12px;font-size:16px}
+form{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+label{display:flex;flex-direction:column;gap:4px;font-size:12px;color:var(--mut)}
+input,select{padding:8px;border-radius:6px;border:1px solid var(--line);background:var(--bg);color:var(--txt);font-size:14px}
+.actions{grid-column:1/-1;display:flex;gap:8px}
+button.p{background:var(--acc);color:#04210f;border:0;padding:9px 18px;border-radius:6px;font-weight:600;cursor:pointer}
+button.s{background:transparent;color:var(--txt);border:1px solid var(--line);padding:9px 18px;border-radius:6px;cursor:pointer}
+button.mini{padding:4px 10px;font-size:12px;border-radius:5px;border:1px solid var(--line);background:transparent;color:var(--txt);cursor:pointer}
+button.mini.del{color:var(--err);border-color:var(--err)}
+.tw{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{text-align:left;padding:8px;border-bottom:1px solid var(--line);white-space:nowrap}
+th{color:var(--mut);font-weight:500;font-size:12px}
+#msg{position:sticky;top:0;z-index:5;margin:12px 24px 0;padding:10px 14px;border-radius:8px;display:none;font-size:14px;max-width:1052px}
+#msg.ok{display:block;background:#12382a;color:#8ff0bf;border:1px solid var(--acc)}
+#msg.err{display:block;background:#3b1717;color:#ffb3b3;border:1px solid var(--err)}
+.empty{color:var(--mut);padding:12px 0}
